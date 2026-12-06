@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "1.1",
+          "buildVersion": "202612070011",
+          "date": "2026-12-07T00:11:24+01:00",
+          "localizedDescription": "Fix: frames now register immediately and acks work (CRLF line-splitting bug)",
+          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1-202612070011/ShutterLogger.ipa",
+          "size": 674954,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.1",
           "buildVersion": "202612070005",
           "date": "2026-12-07T00:06:04+01:00",
           "localizedDescription": "Four-bar battery, select mode, GPS fixes, Bluetooth timing log",
