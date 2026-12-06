@@ -1,0 +1,29 @@
+{
+  "name": "Shutter Log builds",
+  "identifier": "com.tomarnd.shutterlogger.source",
+  "subtitle": "Film shutter logger",
+  "iconURL": "https://raw.githubusercontent.com/TomArnd/shutter-logger-altstore/main/icon.png",
+  "apps": [
+    {
+      "name": "Shutter Log",
+      "bundleIdentifier": "com.example.shutterlogger.app",
+      "developerName": "Tom",
+      "subtitle": "Hot shoe shutter logger",
+      "localizedDescription": "Logs film frames with time and GPS from a Bluno Beetle hot shoe sensor.",
+      "iconURL": "https://raw.githubusercontent.com/TomArnd/shutter-logger-altstore/main/icon.png",
+      "tintColor": "E2543E",
+      "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "202612070005",
+          "date": "2026-12-07T00:06:04+01:00",
+          "localizedDescription": "Four-bar battery, select mode, GPS fixes, Bluetooth timing log",
+          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1-202612070005/ShutterLogger.ipa",
+          "size": 673831,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
