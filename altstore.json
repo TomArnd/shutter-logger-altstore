@@ -14,6 +14,15 @@
       "tintColor": "E2543E",
       "versions": [
         {
+          "version": "1.1.5",
+          "buildVersion": "202612070029",
+          "date": "2026-12-07T00:29:53+01:00",
+          "localizedDescription": "Select mode now uses the standard iOS selection UI",
+          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.5-202612070029/ShutterLogger.ipa",
+          "size": 674912,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.1.4",
           "buildVersion": "202612070028",
           "date": "2026-12-07T00:28:27+01:00",
