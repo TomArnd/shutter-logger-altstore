@@ -14,6 +14,15 @@
       "tintColor": "E2543E",
       "versions": [
         {
+          "version": "1.1.17",
+          "buildVersion": "202612070122",
+          "date": "2026-12-07T01:23:05+01:00",
+          "localizedDescription": "Top-left: Rolls menu button (open rolls) and + button to add a new roll; current roll name shown as title",
+          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.17-202612070122/ShutterLogger.ipa",
+          "size": 762997,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.1.16",
           "buildVersion": "202612070120",
           "date": "2026-12-07T01:20:52+01:00",
@@ -92,15 +101,6 @@
           "localizedDescription": "Searchable film stock and lens lists; picking a film sets its ISO",
           "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.10-202612070053/ShutterLogger.ipa",
           "size": 714038,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1.9",
-          "buildVersion": "202612070038",
-          "date": "2026-12-07T00:38:25+01:00",
-          "localizedDescription": "35 mm roll length independent of camera, half-frame cameras offer 48/72, shorter end-of-roll notification",
-          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.9-202612070038/ShutterLogger.ipa",
-          "size": 698293,
           "minOSVersion": "17.0"
         }
       ]
