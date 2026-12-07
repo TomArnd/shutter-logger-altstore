@@ -14,6 +14,15 @@
       "tintColor": "E2543E",
       "versions": [
         {
+          "version": "1.1.14",
+          "buildVersion": "202612070114",
+          "date": "2026-12-07T01:14:16+01:00",
+          "localizedDescription": "Delete whole rolls (button or swipe, with confirmation)",
+          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.14-202612070114/ShutterLogger.ipa",
+          "size": 761451,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.1.13",
           "buildVersion": "202612070111",
           "date": "2026-12-07T01:11:51+01:00",
@@ -92,15 +101,6 @@
           "localizedDescription": "End-of-roll notification (logging continues past the set length)",
           "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.7-202612070032/ShutterLogger.ipa",
           "size": 682618,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1.6",
-          "buildVersion": "202612070031",
-          "date": "2026-12-07T00:31:28+01:00",
-          "localizedDescription": "Roll format (35 mm / 120) and length, with a Frame x of y counter",
-          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.6-202612070031/ShutterLogger.ipa",
-          "size": 680443,
           "minOSVersion": "17.0"
         }
       ]
