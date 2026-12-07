@@ -14,6 +14,15 @@
       "tintColor": "E2543E",
       "versions": [
         {
+          "version": "1.2.2",
+          "buildVersion": "202612071113",
+          "date": "2026-12-07T11:13:43+01:00",
+          "localizedDescription": "Now available in French, Spanish and German (follows your iPhone's language)",
+          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.2.2-202612071113/ShutterLogger.ipa",
+          "size": 791463,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.2.1",
           "buildVersion": "202612070127",
           "date": "2026-12-07T01:27:57+01:00",
@@ -92,15 +101,6 @@
           "localizedDescription": "Resulting ISO shown in the push/pull menu; several open rolls",
           "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.12-202612070109/ShutterLogger.ipa",
           "size": 748338,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1.11",
-          "buildVersion": "202612070108",
-          "date": "2026-12-07T01:08:49+01:00",
-          "localizedDescription": "Several rolls open at once: add a roll per camera and switch between them",
-          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.11-202612070108/ShutterLogger.ipa",
-          "size": 747874,
           "minOSVersion": "17.0"
         }
       ]
