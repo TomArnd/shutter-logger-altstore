@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "1.1.11",
+          "buildVersion": "202612070108",
+          "date": "2026-12-07T01:08:49+01:00",
+          "localizedDescription": "Several rolls open at once: add a roll per camera and switch between them",
+          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.11-202612070108/ShutterLogger.ipa",
+          "size": 747874,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.1.11",
           "buildVersion": "202612070105",
           "date": "2026-12-07T01:06:05+01:00",
           "localizedDescription": "Film and lens search, push/pull ISO, camera double-signal test (ignores every second signal)",
@@ -92,15 +101,6 @@
           "localizedDescription": "Fix: acks now sent even when the connection was restored without service discovery",
           "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.4-202612070028/ShutterLogger.ipa",
           "size": 675598,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1.3",
-          "buildVersion": "202612070011",
-          "date": "2026-12-07T00:11:51+01:00",
-          "localizedDescription": "Fix: frames register immediately and acks work (CRLF line-splitting bug)",
-          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.3-202612070011/ShutterLogger.ipa",
-          "size": 674955,
           "minOSVersion": "17.0"
         }
       ]
