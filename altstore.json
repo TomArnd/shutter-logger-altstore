@@ -14,6 +14,15 @@
       "tintColor": "E2543E",
       "versions": [
         {
+          "version": "1.1.16",
+          "buildVersion": "202612070120",
+          "date": "2026-12-07T01:20:52+01:00",
+          "localizedDescription": "Efficiency: fewer screen redraws and allocations during Bluetooth traffic",
+          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.16-202612070120/ShutterLogger.ipa",
+          "size": 763001,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.1.15",
           "buildVersion": "202612070115",
           "date": "2026-12-07T01:15:39+01:00",
@@ -92,15 +101,6 @@
           "localizedDescription": "35 mm roll length independent of camera, half-frame cameras offer 48/72, shorter end-of-roll notification",
           "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.9-202612070038/ShutterLogger.ipa",
           "size": 698293,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1.8",
-          "buildVersion": "202612070036",
-          "date": "2026-12-07T00:37:01+01:00",
-          "localizedDescription": "Searchable camera database that sets film format and roll length",
-          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.8-202612070036/ShutterLogger.ipa",
-          "size": 697479,
           "minOSVersion": "17.0"
         }
       ]
