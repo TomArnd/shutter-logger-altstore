@@ -14,6 +14,15 @@
       "tintColor": "E2543E",
       "versions": [
         {
+          "version": "1.2.1",
+          "buildVersion": "202612070127",
+          "date": "2026-12-07T01:27:57+01:00",
+          "localizedDescription": "Signals from the camera test (including a slow second signal after the test closes) are never logged as frames",
+          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.2.1-202612070127/ShutterLogger.ipa",
+          "size": 766002,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.2.0",
           "buildVersion": "202612070126",
           "date": "2026-12-07T01:26:59+01:00",
@@ -92,15 +101,6 @@
           "localizedDescription": "Several rolls open at once: add a roll per camera and switch between them",
           "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.11-202612070108/ShutterLogger.ipa",
           "size": 747874,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1.11",
-          "buildVersion": "202612070105",
-          "date": "2026-12-07T01:06:05+01:00",
-          "localizedDescription": "Film and lens search, push/pull ISO, camera double-signal test (ignores every second signal)",
-          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.11-202612070105/ShutterLogger.ipa",
-          "size": 740278,
           "minOSVersion": "17.0"
         }
       ]
