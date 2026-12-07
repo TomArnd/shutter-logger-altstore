@@ -14,6 +14,15 @@
       "tintColor": "E2543E",
       "versions": [
         {
+          "version": "1.1.18",
+          "buildVersion": "202612070123",
+          "date": "2026-12-07T01:23:50+01:00",
+          "localizedDescription": "Added 12 and 18 exposures as roll length options for 35 mm",
+          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.18-202612070123/ShutterLogger.ipa",
+          "size": 763016,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.1.17",
           "buildVersion": "202612070122",
           "date": "2026-12-07T01:23:05+01:00",
@@ -92,15 +101,6 @@
           "localizedDescription": "Searchable film and lens lists, push/pull ISO, camera double-signal test",
           "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.11-202612070101/ShutterLogger.ipa",
           "size": 738873,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1.10",
-          "buildVersion": "202612070053",
-          "date": "2026-12-07T00:53:40+01:00",
-          "localizedDescription": "Searchable film stock and lens lists; picking a film sets its ISO",
-          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.10-202612070053/ShutterLogger.ipa",
-          "size": 714038,
           "minOSVersion": "17.0"
         }
       ]
