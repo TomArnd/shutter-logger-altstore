@@ -14,6 +14,15 @@
       "tintColor": "E2543E",
       "versions": [
         {
+          "version": "1.2.4",
+          "buildVersion": "202612072147",
+          "date": "2026-12-07T21:47:14+01:00",
+          "localizedDescription": "Battery level now matches the real charge (it was reading about 0.45 V low)",
+          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.2.4-202612072147/ShutterLogger.ipa",
+          "size": 794879,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.2.3",
           "buildVersion": "202612072142",
           "date": "2026-12-07T21:42:54+01:00",
@@ -92,15 +101,6 @@
           "localizedDescription": "Delete whole rolls (button or swipe, with confirmation)",
           "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.14-202612070114/ShutterLogger.ipa",
           "size": 761451,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1.13",
-          "buildVersion": "202612070111",
-          "date": "2026-12-07T01:11:51+01:00",
-          "localizedDescription": "Remembers the signal test per camera; previously used cameras, films and lenses listed first",
-          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.13-202612070111/ShutterLogger.ipa",
-          "size": 756542,
           "minOSVersion": "17.0"
         }
       ]
