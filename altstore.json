@@ -14,6 +14,15 @@
       "tintColor": "E2543E",
       "versions": [
         {
+          "version": "1.2.6",
+          "buildVersion": "202612072205",
+          "date": "2026-12-07T22:06:03+01:00",
+          "localizedDescription": "Shots taken while the phone is away are now kept even if you switch the logger off (needs firmware 3). Notification when the logger battery is low.",
+          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.2.6-202612072205/ShutterLogger.ipa",
+          "size": 801318,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.2.5",
           "buildVersion": "202612072156",
           "date": "2026-12-07T21:56:35+01:00",
@@ -92,15 +101,6 @@
           "localizedDescription": "Efficiency: fewer screen redraws and allocations during Bluetooth traffic",
           "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.16-202612070120/ShutterLogger.ipa",
           "size": 763001,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1.15",
-          "buildVersion": "202612070115",
-          "date": "2026-12-07T01:15:39+01:00",
-          "localizedDescription": "Roll menu in the title bar replaces the roll picker and Open rolls list",
-          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.15-202612070115/ShutterLogger.ipa",
-          "size": 761567,
           "minOSVersion": "17.0"
         }
       ]
