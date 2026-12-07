@@ -14,6 +14,15 @@
       "tintColor": "E2543E",
       "versions": [
         {
+          "version": "1.2.5",
+          "buildVersion": "202612072156",
+          "date": "2026-12-07T21:56:35+01:00",
+          "localizedDescription": "Ready for logger firmware 2: reads the true battery voltage, and asks for it as soon as it connects. Works with the old firmware too",
+          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.2.5-202612072156/ShutterLogger.ipa",
+          "size": 795375,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.2.4",
           "buildVersion": "202612072147",
           "date": "2026-12-07T21:47:14+01:00",
@@ -92,15 +101,6 @@
           "localizedDescription": "Roll menu in the title bar replaces the roll picker and Open rolls list",
           "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.15-202612070115/ShutterLogger.ipa",
           "size": 761567,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1.14",
-          "buildVersion": "202612070114",
-          "date": "2026-12-07T01:14:16+01:00",
-          "localizedDescription": "Delete whole rolls (button or swipe, with confirmation)",
-          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.14-202612070114/ShutterLogger.ipa",
-          "size": 761451,
           "minOSVersion": "17.0"
         }
       ]
