@@ -14,6 +14,15 @@
       "tintColor": "E2543E",
       "versions": [
         {
+          "version": "1.1.12",
+          "buildVersion": "202612070109",
+          "date": "2026-12-07T01:09:45+01:00",
+          "localizedDescription": "Resulting ISO shown in the push/pull menu; several open rolls",
+          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.12-202612070109/ShutterLogger.ipa",
+          "size": 748338,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.1.11",
           "buildVersion": "202612070108",
           "date": "2026-12-07T01:08:49+01:00",
@@ -92,15 +101,6 @@
           "localizedDescription": "Select mode now uses the standard iOS selection UI",
           "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.5-202612070029/ShutterLogger.ipa",
           "size": 674912,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1.4",
-          "buildVersion": "202612070028",
-          "date": "2026-12-07T00:28:27+01:00",
-          "localizedDescription": "Fix: acks now sent even when the connection was restored without service discovery",
-          "downloadURL": "https://github.com/TomArnd/shutter-logger-altstore/releases/download/v1.1.4-202612070028/ShutterLogger.ipa",
-          "size": 675598,
           "minOSVersion": "17.0"
         }
       ]
